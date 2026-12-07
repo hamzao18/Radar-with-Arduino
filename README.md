@@ -6,7 +6,7 @@
 
 ---
 
-## English 🌍
+## English 
 
 A real-time **180°** radar system that detects objects, measures their distances, and visualizes them on a **Processing** simulation screen with light and sound alerts.
 
@@ -53,6 +53,6 @@ A **servo motor** sweeps across **180 degrees** carrying an **ultrasonic sensor*
 ## Project Structure | هيكل الملفات 📁
 
 ```text
-├── arduino/        # Arduino sketch (.ino)
-├── processing/     # Processing simulation sketch (.pde)
+├── arduino/        # Arduino Code (.ino)
+├── processing/     # Processing simulation (.pde)
 └── README.md
